@@ -2,14 +2,14 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/model-evaluation-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/model-evaluation-engineer-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
-**Overall: 79%**
+**Overall: 92%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `██████░░░░` 58% | 34/59 exercises solved |
+| Solutions | `████████░░` 83% | 49/59 exercises solved |
 
 ## Modules
 
@@ -24,9 +24,9 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | `mod-107-generative-and-multimodal-eval` | ✅ Complete | 26,851 | 7 | 5 | — | 5/5 |
 | `mod-108-agent-and-tool-eval` | ✅ Complete | 26,383 | 6 | 5 | — | 5/5 |
 | `mod-109-safety-and-red-team-eval` | ✅ Complete | 29,890 | 7 | 5 | — | 0/5 |
-| `mod-110-production-eval-regression` | ✅ Complete | 34,428 | 7 | 6 | — | 0/6 |
-| `mod-111-eval-platform-engineering` | ✅ Complete | 27,752 | 6 | 5 | — | 0/5 |
-| `mod-112-eval-systems-design` | ✅ Complete | 29,126 | 6 | 4 | — | 0/4 |
+| `mod-110-production-eval-regression` | ✅ Complete | 34,428 | 7 | 6 | — | 6/6 |
+| `mod-111-eval-platform-engineering` | ✅ Complete | 27,752 | 6 | 5 | — | 5/5 |
+| `mod-112-eval-systems-design` | ✅ Complete | 29,126 | 6 | 4 | — | 4/4 |
 
 ## How this is calculated
 
