@@ -2,20 +2,20 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/model-evaluation-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/model-evaluation-engineer-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
-**Overall: 92%**
+**Overall: 96%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `████████░░` 83% | 49/59 exercises solved |
+| Solutions | `█████████░` 92% | 54/59 exercises solved |
 
 ## Modules
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-101-evaluation-foundations` | ✅ Complete | 17,968 | 7 | 5 | — | 0/5 |
+| `mod-101-evaluation-foundations` | ✅ Complete | 17,968 | 7 | 5 | — | 5/5 |
 | `mod-102-benchmark-engineering` | ✅ Complete | 24,917 | 7 | 5 | — | 5/5 |
 | `mod-103-classical-ml-eval-depth` | ✅ Complete | 27,014 | 7 | 5 | — | 5/5 |
 | `mod-104-llm-benchmark-harnesses` | ✅ Complete | 27,030 | 7 | 5 | — | 5/5 |
