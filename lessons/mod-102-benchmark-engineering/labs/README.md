@@ -1,5 +1,9 @@
 # Labs for mod-102-benchmark-engineering (Benchmark Engineering: Constructing, Versioning, and Decontaminating Datasets)
 
-Planned labs:
+Guided, step-by-step hands-on sessions with supplied data, concrete expected outputs, and short checkpoints. Labs are narrower than the open-ended `exercises/` in this module — they walk you through one computation on one dataset, so you can feel each chapter's tool in your hands before you try to apply it at scale.
 
-- `lab-01` — lab-01
+The labs are independent; take them in any order after the chapters they cover. Each lab's follow-up section points to the paired exercise that generalises the mechanics.
+
+- [`lab-01-three-hashes-in-your-hands.md`](lab-01-three-hashes-in-your-hands.md) — build a tiny four-item benchmark, compute `dataset_hash`, `task_hash`, and `evaluator_hash`, then make three targeted edits and observe exactly which hash moves for each. Proves by construction why "any hash change is at least a MINOR bump." Covers chapter 06. ~45 minutes.
+- [`lab-02-cohens-kappa-and-the-kappa-paradox.md`](lab-02-cohens-kappa-and-the-kappa-paradox.md) — compute Cohen's κ by hand on two 20-item two-annotator tables with identical 80% raw agreement but different marginals; see κ go from +0.60 to −0.11 and feel the chapter-04 kappa paradox directly. Verify in `scikit-learn` and touch linear/quadratic weighting on an ordinal mini-example. Covers chapter 04. ~45 minutes.
+- [`lab-03-ngram-contamination-on-a-toy-corpus.md`](lab-03-ngram-contamination-on-a-toy-corpus.md) — implement a 25-line n-gram overlap detector and run it on 6 items against a 12-doc toy corpus. See three verbatim hits, one threshold-sensitive partial match, one true negative, and one paraphrased item that n-gram cannot see — the direct motivation for pairing surface with embedding detection. Covers chapter 05. ~45 minutes.
