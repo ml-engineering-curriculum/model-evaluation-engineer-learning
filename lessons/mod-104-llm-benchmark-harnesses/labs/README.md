@@ -1,5 +1,9 @@
 # Labs for mod-104-llm-benchmark-harnesses (LLM Benchmark Harnesses: lm-eval-harness, HELM, OpenAI Evals, Inspect)
 
-Planned labs:
+Guided hands-on sessions for the module. Each lab is tight (45–60 minutes), works from supplied inputs rather than live benchmark runs, and exercises a specific mechanic that the open-ended [`exercises/`](../exercises/) build on. No GPU or harness install is required — the labs run entirely in a Python REPL with stdlib and `numpy`.
 
-- `lab-01` — lab-01
+- [`lab-01-loglikelihood-vs-generation-on-a-four-item-toy.md`](lab-01-loglikelihood-vs-generation-on-a-four-item-toy.md) — compute `acc`, `acc_norm`, and generation-mode predictions on a 4-item, 3-choice toy from supplied token-level log-probs and canned generations; build the 2×2 ranking-vs-generation agreement table; flip the gap and name the mechanism. Covers Chapter 03 arithmetic end-to-end, with a side pass through Chapter 02's `doc_to_choice` whitespace convention.
+- [`lab-02-four-gap-sources-diagnostic-drill.md`](lab-02-four-gap-sources-diagnostic-drill.md) — classify four `(reference, rerun)` config deltas under Chapter 04's four gap-source categories (prompt template, decoding, normalisation, dataset revision), produce the field-level diff, and write the one-line corrective action for each. A pure analytic drill, no live run required.
+- [`lab-03-build-a-reproducibility-manifest.md`](lab-03-build-a-reproducibility-manifest.md) — assemble a complete `MANIFEST.md` from a supplied `results.json` config, a `pip freeze`, and a first-item rendered prompt; compute the `task_config_sha256` and the `prompt_template_sha256`; simulate a harness upgrade that moves a YAML default and diff the two MANIFESTs. Covers Chapter 07's reproducibility pinning protocol with the hashes directly in your hands.
+
+The labs do not duplicate the [`exercises/`](../exercises/): labs are small guided sessions on supplied data; exercises are open-ended multi-hour assignments against real datasets, models, and harness installs.
