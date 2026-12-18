@@ -160,10 +160,10 @@ Illustrative numbers (treat these as placeholders — verify against current ven
 
 | Line                                             | Prolific-style crowd estimate       | Notes                                                                                           |
 | ------------------------------------------------ | ----------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Platform fee per label                           | $0.05–$0.20                         | Typical range on self-serve platforms for pairwise-preference items. <!-- needs-research: current platform fee ranges --> |
-| Annotator pay per label                          | $0.20–$0.50                         | Depends on time-per-item and the platform's minimum pay rate. <!-- needs-research: current Prolific minimum rates --> |
+| Platform fee per label                           | $0.05–$0.20                         | Prolific bills platform fee as a percentage of participant reward (42.8% corporate / 33.3% academic as of late 2026, per [Prolific pricing](https://www.prolific.com/pricing)) rather than a flat per-label fee; the dollar range is the effective per-label fee at typical reward sizes. |
+| Annotator pay per label                          | $0.20–$0.50                         | Depends on time-per-item; Prolific's platform minimum is £6/$8 per hour, with £9/$12 per hour recommended ([Prolific pricing](https://www.prolific.com/pricing), accessed late 2026). |
 | Adjudication (assume 20% rate, cost ~$1.50/item) | 0.20 * 5000 * $1.50 = $1,500/week  | Chapter-05 "normal" adjudication rate is 15–30%; using 20% here                                 |
-| Tooling amortized                                | ~$0 for Prolific's native UI; ~$100–$300/week for Label Studio self-host | <!-- needs-research: Label Studio self-host cost at 5k/week --> |
+| Tooling amortized                                | ~$0 for Prolific's native UI; ~$100–$300/week for Label Studio self-host | Label Studio Community Edition is Apache-2.0 licensed with no software cost ([HumanSignal pricing](https://humansignal.com/pricing/)); the range covers infrastructure hosting and varies with deployment. |
 | Management overhead                              | 0.25 FTE * burdened cost / week = ~$1,000–$2,500/week | Chapter 07 explicitly names this line as "often missed"                                         |
 | **Total per week**                               | ~$4,500–$8,500/week                 | ~$0.90–$1.70 per label all-in                                                                   |
 
@@ -173,7 +173,7 @@ Illustrative numbers (treat these as placeholders — verify against current ven
 
 | Line                                                  | Expert-panel estimate                      | Notes                                                                                |
 | ----------------------------------------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------ |
-| Platform fee per label (if via Mercor-style match)    | $2–$5 (platform margin on top of expert fee) | <!-- needs-research: current Mercor-style expert-match platform margins -->          |
+| Platform fee per label (if via Mercor-style match)    | $2–$5 (platform margin on top of expert fee) | Mercor's reported markup over contractor pay is roughly 30–35% ([Contrary Research, 2025](https://research.contrary.com/company/mercor)); the dollar range applies that margin to the per-label expert pay below. |
 | Annotator pay per label                               | $8–$20 (expert hourly / items per hour)     | Chapter 07: "Costs are 5–20× a general crowd"                                        |
 | Adjudication (25% rate, expert-reviewed, $25/item)    | 0.25 * 300 * $25 = $1,875/week              | High per-item adjudication cost because adjudication by second expert               |
 | Tooling amortized                                     | ~$100–$300/week                             | Same labelling tool for experts as for crowd                                         |
