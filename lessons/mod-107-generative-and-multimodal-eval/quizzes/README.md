@@ -1,3 +1,5 @@
-# Generative and Multimodal Evaluation: Code, Math, RAG, Vision quizzes
+# Quizzes for mod-107-generative-and-multimodal-eval (Generative and Multimodal Evaluation: Code, Math, RAG, Vision)
 
-Authored under the autonomous fill-in loop.
+Knowledge checks for the module. Each quiz is multiple-choice with an answer key and per-question chapter pointers, designed to be worked through without re-reading the chapters first and then compared against the key.
+
+- [`quiz-01-generative-and-multimodal-eval.md`](quiz-01-generative-and-multimodal-eval.md) — 12 multiple-choice questions covering chapters 01–07. Tests the four-family taxonomy and canonical instruments (Ch 01), the Chen et al. unbiased pass@k estimator and sandbox/timeout discipline (Ch 02), the layered math-extractor pipeline and the three-number format-compliance / extracted / overall-accuracy discipline (Ch 03), the four RAGAS metrics and judge-choice defaults (Ch 04), the per-metric RAG failure modes — omission blind spot, grounded-in-wrong-context, topicality-vs-correctness, context-precision's `k`-sensitivity — and the composite-vs-components rule (Ch 05), POPE / modality coverage (Ch 06), and the product-shaped-suite construction pattern with sentinel items and coverage-gaps writeup (Ch 07). ~25 minutes.
